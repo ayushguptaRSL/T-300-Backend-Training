@@ -1,0 +1,12 @@
+# Compiled output
+out/
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
